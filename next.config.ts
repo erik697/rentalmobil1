@@ -1,7 +1,20 @@
-import type { NextConfig } from "next";
+import type { Config } from "tailwindcss";
 
-const nextConfig: NextConfig = {
-  /* config options here */
+const config: Config = {
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx}",
+    "./components/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        roboto: ['var(--font-roboto)'],
+      },
+      colors: {
+        primary: '#007bff',
+      },
+    },
+  },
+  plugins: [],
 };
-
-export default nextConfig;
+export default config;
